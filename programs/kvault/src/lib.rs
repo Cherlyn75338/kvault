@@ -273,3 +273,6 @@ pub enum KaminoVaultError {
 
 pub type KaminoVaultResult<T = ()> = std::result::Result<T, KaminoVaultError>;
 
+#[cfg(test)]
+mod tests;
+
